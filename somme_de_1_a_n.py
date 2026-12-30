@@ -5,6 +5,6 @@ somme = 0
 
 while i<= n:
     somme = somme + i
-    i = i + 1
+    i = compteur + 1
 
 print("Somme :", somme)
